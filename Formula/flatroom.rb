@@ -1,8 +1,8 @@
 class Flatroom < Formula
   desc "System-wide room correction for macOS: FIR convolution, no virtual driver"
   homepage "https://github.com/taguirrer/flatroom"
-  url "https://github.com/taguirrer/flatroom/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "bc257d202b7ea534d85415d2e38bd34b5fb37076e842cbf9b595e86054d5310b"
+  url "https://github.com/taguirrer/flatroom/archive/refs/tags/v0.1.3.tar.gz"
+  sha256 "a66d7033624741c53f142de6b6112c96e960edf193d4d1856358960ffbf7de2f"
   license "GPL-3.0-only"
   head "https://github.com/taguirrer/flatroom.git", branch: "main"
 
